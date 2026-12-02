@@ -17,9 +17,9 @@
 Summary: Cinnamon Screensaver
 Name:    cinnamon-screensaver
 Version: 6.8.1
-Release: 2
+Release: 3
 License: GPLv2+ and LGPLv2+
-URL:     https://cinnamon.linuxmint.com
+URL:     https://github.com/linuxmint/cinnamon-screensaver
 Group:   Graphical desktop/Cinnamon
 
 Source0: https://github.com/linuxmint/cinnamon-screensaver/archive/%{version}/%{name}-%{version}.tar.gz
